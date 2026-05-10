@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply selection:bg-black selection:text-white;
+  }
+}
+
+/* Custom styles for professional feel */
+textarea::placeholder, input::placeholder {
+  @apply text-black/20;
+}
+
+scrollbar-width: thin;
+scrollbar-color: rgba(0,0,0,0.1) transparent;
